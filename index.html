@@ -38,10 +38,18 @@ footer{background:var(--ink);color:var(--cream);padding:40px 7%;display:flex;jus
  footer{flex-direction:column;align-items:flex-start;padding:32px 7%;gap:17px}.footlinks{gap:14px}.float{right:12px;bottom:12px;padding:11px 13px;font-size:9px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation:none!important;transition:none!important}}
+
+.services{padding:88px 7%;background:var(--pink);border-bottom:2px solid var(--ink)}
+.servicegrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.serviceitem{background:var(--cream);border:2px solid var(--ink);padding:25px 23px;min-height:190px;box-shadow:5px 5px 0 var(--ink)}
+.serviceitem .num{font-size:10px;font-weight:900;letter-spacing:2px;color:var(--red)}
+.serviceitem h3{font-size:25px;letter-spacing:-1px;margin:14px 0 9px}
+.serviceitem p{font-size:12px;line-height:1.75;margin:0}
+@media(max-width:640px){.services{padding:68px 6%}.servicegrid{grid-template-columns:1fr;gap:13px}.serviceitem{min-height:0;padding:22px}}
 </style></head>
 <body>
 <div class="topline">Sugar Room 19 · A little extra sweet · Made with love by Sanjana</div>
-<header><a class="logo" href="#home"><b>SUGAR ROOM 19 ✳</b><small>CAKES · DESSERTS · GOOD TIMES</small></a><nav><a href="#collections">The menu</a><a href="#about">Gifting</a><a href="#gallery">Our work</a><a class="navbtn" href="https://www.instagram.com/sugar.room19/" target="_blank" rel="noopener">Let's order ↗</a></nav></header>
+<header><a class="logo" href="#home"><b>SUGAR ROOM 19 ✳</b><small>CAKES · DESSERTS · GOOD TIMES</small></a><nav><a href="#collections">The menu</a><a href="#services">Services</a><a href="#about">Gifting</a><a href="#gallery">Our work</a><a class="navbtn" href="https://www.instagram.com/sugar.room19/" target="_blank" rel="noopener">Let's order ↗</a></nav></header>
 <main>
 <section class="hero" id="home"><div class="hero-copy"><div class="kicker">Custom cakes · Desserts · Hampers</div><h1>Life is<br>short.<br><em>Eat cake.</em></h1><p>Big celebrations, little wins and everything in between deserve something delicious. Meet your new favourite corner for customised cakes, desserts, cookies and thoughtful gifting.</p><div class="actions"><a class="btn" href="https://www.instagram.com/sugar.room19/" target="_blank" rel="noopener">Order your happy ↗</a><a class="plainlink" href="#collections">Explore the good stuff ↓</a></div></div><div class="hero-art"><div class="scribble">Freshly made joy!</div><div class="mainpic"><img src="https://raw.githubusercontent.com/Sanjeev2206/sugar.room19/main/sugar%201.png" alt="Signature Sugar Room bakery creation" fetchpriority="high"></div><div class="sticker">BAKED<br>WITH<br>♥ LOVE</div></div></section>
 <div class="marquee"><span>CAKE IT EASY ✳ CUSTOM MADE ✳ GOOD MOOD FOOD ✳ SWEETEN YOUR DAY ✳ CAKE IT EASY ✳ CUSTOM MADE ✳ GOOD MOOD FOOD ✳ SWEETEN YOUR DAY ✳ </span></div>
@@ -51,6 +59,18 @@ footer{background:var(--ink);color:var(--cream);padding:40px 7%;display:flex;jus
 <article class="card"><div class="cardpic"><img src="https://raw.githubusercontent.com/Sanjeev2206/sugar.room19/main/sugar%204.jpg" alt="Desserts from Sugar Room" loading="lazy"></div><div class="cardtext"><small>02 / Little indulgences</small><h3>Desserts & Treats</h3><p>Sweet little reasons to pause, smile and savour the moment.</p></div></article>
 <article class="card"><div class="cardpic"><img src="https://raw.githubusercontent.com/Sanjeev2206/sugar.room19/main/sugar%205.jpg" alt="Cookies and baked goodies" loading="lazy"></div><div class="cardtext"><small>03 / Share the joy</small><h3>Cookies & Bakes</h3><p>Comforting favourites and delicious bites made for passing around.</p></div></article>
 </div></section>
+
+<section class="services" id="services">
+<div class="sectionhead"><div class="eyebrow">Made for your moments</div><h2>Something sweet<br><em>for every occasion.</em></h2><p>From boardroom celebrations to once-in-a-lifetime weddings, let's make your moments taste even better.</p></div>
+<div class="servicegrid">
+<article class="serviceitem"><span class="num">01 / WORKPLACE CELEBRATIONS</span><h3>Corporate Cakes</h3><p>Branded cakes and celebration treats for office events, launches, milestones and team celebrations.</p></article>
+<article class="serviceitem"><span class="num">02 / YOUR BIG DAY</span><h3>Wedding Cakes</h3><p>Beautifully customised wedding cakes designed to complement your celebration and make the day memorable.</p></article>
+<article class="serviceitem"><span class="num">03 / THE PARTY EDIT</span><h3>Birthday Cakes</h3><p>Personalised cakes for birthdays, surprise parties and all the people you love celebrating.</p></article>
+<article class="serviceitem"><span class="num">04 / LITTLE MILESTONES</span><h3>Special Occasions</h3><p>Sweet creations for anniversaries, engagements, baby showers, graduations and festive gatherings.</p></article>
+<article class="serviceitem"><span class="num">05 / THOUGHTFUL TREATS</span><h3>Custom Desserts</h3><p>Dessert tables, cookies and sweet treats tailored to your theme, taste and guest list.</p></article>
+<article class="serviceitem"><span class="num">06 / BUSINESS & BULK ORDERS</span><h3>Corporate Hampers</h3><p>Curated gifting boxes and bulk orders for clients, employees, events and festive gifting.</p></article>
+</div>
+</section>
 <section class="hampers" id="about"><div class="hamperpic"><img src="https://raw.githubusercontent.com/Sanjeev2206/sugar.room19/main/sugar%206.jpg" alt="Sugar Room gifting and bakery assortment" loading="lazy"></div><div class="hampercopy"><div class="eyebrow">A gift that gets remembered</div><h2>Send a little<br><em>sweetness.</em></h2><p>Make someone’s day, thank your team or celebrate a milestone with thoughtful sweet gifting. Ask us about customised corporate and bulk hampers made for your occasion.</p><div class="tags"><span>Custom gifting</span><span>Corporate hampers</span><span>Bulk orders</span><span>Celebration boxes</span></div><a class="btn" href="https://www.instagram.com/sugar.room19/" target="_blank" rel="noopener">Plan a hamper ↗</a></div></section>
 <section class="gallery" id="gallery"><div class="sectionhead"><div class="eyebrow">Straight from our kitchen</div><h2>A feed full of<br><em>good taste.</em></h2><p>Tap a picture to open the original Sugar Room Instagram post.</p></div><div class="instagrid">
 <a class="thumb" href="https://www.instagram.com/p/DhQBrp2SaM0/?hl=en" target="_blank" rel="noopener"><img src="https://raw.githubusercontent.com/Sanjeev2206/sugar.room19/main/sugar%201.png" alt="Sugar Room post 1" loading="lazy"></a>
